@@ -16,7 +16,7 @@ h1 {font-size:3rem!important;} textarea {font-size:1.15rem!important;}
 </style>""", unsafe_allow_html=True)
 st.title("De la reunión a la acción")
 st.subheader("Un asistente local para el trabajo comercial")
-st.caption("Demo en un equipo Dell con tecnología Intel · Contenido ficticio · Borradores para revisión")
+st.caption("Demo en un equipo con tecnología Intel · Contenido ficticio · Borradores para revisión")
 
 @st.cache_resource
 def engine():

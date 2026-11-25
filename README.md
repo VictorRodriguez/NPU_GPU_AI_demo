@@ -6,13 +6,13 @@ This is a working project implementation, **not yet validated on your specific l
 
 ## 1. Windows prerequisites
 
-- Windows 11 x64 on your Panther Lake Dell laptop; 32 GB system RAM.
+- Windows 11 x64 on your Panther Lake OEM laptop; 32 GB system RAM.
 - Python **3.11 x64** from https://www.python.org/downloads/windows/ (include the Python Launcher).
 - VS Code with Microsoft's Python extension.
-- Current Dell-approved graphics and Intel AI Boost/NPU drivers for the exact Dell model. Check Device Manager for Intel graphics and Intel AI Boost. Reboot after driver changes.
+- Current OEM-approved graphics and Intel AI Boost/NPU drivers for the exact OEM model. Check Device Manager for Intel graphics and Intel AI Boost. Reboot after driver changes.
 - Internet for pip installation and the initial model downloads. Allow several GB of model downloads, disk space for dependencies and caches, and time for initial compilation.
 
-Run everything below in **Windows PowerShell, not the WSL terminal**. In VS Code use Terminal → Select Default Profile → PowerShell. Extract the ZIP to a writable local folder, then File → Open Folder → `dell_ai_demo` (the folder containing this README).
+Run everything below in **Windows PowerShell, not the WSL terminal**. In VS Code use Terminal → Select Default Profile → PowerShell. Extract the ZIP to a writable local folder, then File → Open Folder →  (the folder containing this README).
 
 ## 2. Install
 
@@ -107,11 +107,11 @@ Edit `config.json` only between runs and restart Streamlit afterward.
 - For diagnostic CPU runs, set a target to `CPU` explicitly. The interface/report will say CPU. Restore NPU/GPU and rehearse before presenting.
 - Language is `es`; use `en` for English audio. This changes ASR language; the assistant prompt remains Spanish.
 - Missing/incomplete model: rerun `download_models.py` online. Downloads resume at the saved revision.
-- NPU compilation error: verify Dell/Intel driver and OpenVINO compatibility; copy the full error for troubleshooting. A detected device alone does not prove every model compiles.
+- NPU compilation error: verify OEM/Intel driver and OpenVINO compatibility; copy the full error for troubleshooting. A detected device alone does not prove every model compiles.
 - GPU memory issue: close other memory-heavy apps. Shared system RAM is not all available to the GPU. Do not assume 32 GB guarantees any model will fit.
 - Slow first run: allow compilation to finish, then rehearse again. No speed or accuracy target is promised.
 - Browser changes or inputs clear the prior source's transcript; changed text marks old output stale and disables its export until regenerated.
-- Generated output needs review. The prompt discourages fabricated pricing/product details, but this is not a validated Dell product recommendation engine or a pricing tool.
+- Generated output needs review. The prompt discourages fabricated pricing/product details, but this is not a validated OEM product recommendation engine or a pricing tool.
 
 ## Project files
 
@@ -130,4 +130,4 @@ Run host-side tests after installation:
 - https://huggingface.co/OpenVINO/whisper-small-fp16-ov
 - https://huggingface.co/OpenVINO/Qwen3-4B-int4-ov
 
-This is a custom demonstration, not an official Dell application or an endorsement by Dell.
+This is a custom demonstration, not an official OEM application or an endorsement by OEM.
